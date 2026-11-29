@@ -44,11 +44,12 @@
 | الفئة والاستخدام | العلامة/الموديل | المواصفات المنشورة | السعر المنشور | كود PHYSIO MARKET المقترح | المصدر/الحالة |
 |---|---|---|---:|---|---|
 | موجات تصادمية شعاعية للعلاج الطبيعي | PHYSIOLED Onda | جهاز Shockwave؛ الصفحة المحلية تعرض ضمان سنتين، ولا تكفي الصفحة وحدها لتحديد الطاقة والتردد ونوع الرؤوس | 312,499 EGP | DEV-SHOCKWAVE-00004 | Ali Ben Ali، 29-11؛ needs_review |
+| موجات تصادمية شعاعية للعلاج الطبيعي | Modus ESWT Redial – تركي المنشأ | صفحة IMO Care تذكر مقبضًا يدويًا بعمر تشغيلي معلن لا يقل عن 3,000,000 طلقة قبل الصيانة؛ يلزم كتالوج لتحديد الطاقة والتردد والرؤوس | 565,000 EGP | DEV-SHOCKWAVE-00005 | IMO Care، 29-11؛ needs_review |
 | موجات فوق صوتية علاجية | PHYSIOLED Sonora | 1 و3 MHz، شدة قصوى منشورة 3 W/cm²، وضع مستمر/نبضي، شاشة لمس 7 بوصة، رأس مقاوم للماء، ضمان معلن سنتان | 80,399 EGP بصفحة المنتج؛ 89,599 EGP بصفحة الفئة | DEV-ULTRASOUND-00004 | Ali Ben Ali، 29-11؛ needs_review بسبب اختلاف السعر |
 | علاج كهربائي متعدد القنوات | PHYSIOLED Electra 2 | جهاز قناتين؛ الصفحة تعرض تيارات علاجية متعددة، وتحتاج مراجعة كتالوج تفصيلي للتيارات والخرج والملحقات | 98,199 EGP بصفحة المنتج؛ 109,399 EGP بصفحة الفئة | DEV-ELECTRO-00002 | Ali Ben Ali، 29-11؛ needs_review |
 | علاج بالمجال المغناطيسي | PHYSIOLED Tesla | تردد منشور 2–100 Hz ومجال مغناطيسي معلن 100/10 بحسب صفحة البائع؛ وحدة القياس والتكوين النهائي يجب تثبيتهما من الكتالوج | 151,799 EGP بصفحة المنتج؛ 169,099 EGP بصفحة الفئة | DEV-MAGNET-00001 | Ali Ben Ali، 29-11؛ needs_review |
-| TENS/EMS عيادي | Healthtronic | نسخة 2–3 قنوات بحسب وصف البائع؛ الأسعار تختلف بحسب التكوين | 2,400–2,550 EGP قبل VAT؛ توجد صفحات أخرى بأسعار 3,250–3,600 EGP | DEV-TENS-00005 | IMO Care، 29-11؛ needs_review لاختلاف النسخ والسعر |
-| علاج كهربائي متعدد القنوات | Verda Q | 6 قنوات بحسب صفحة المورد؛ يلزم تثبيت نوع التيارات والملحقات | 3,780 EGP قبل VAT | DEV-ELECTRO-00003 | IMO Care، 29-11؛ needs_review |
+| TENS/EMS عيادي | Healthtronic | نسختان 2 و3 قنوات؛ حقيبة، 6 أقطاب كبيرة، أشرطة وكابلات ومحول بحسب صفحة المنتج | 2,400–2,550 EGP قبل VAT؛ النسخة المطورة ذات الشاشة 2,700 EGP قبل VAT | DEV-TENS-00005 | IMO Care، 29-11؛ needs_review لاختلاف النسخ والسعر |
+| علاج كهربائي متعدد القنوات | Verda Q | 6 قنوات، TENS/Faradic وإبر صينية بحسب صفحة المورد؛ الكابلات والبادات متاحة | 3,780 EGP بصفحة المنتج؛ 3,550 EGP بالصفحة الرئيسية، قبل VAT بحسب صفحة المنتج | DEV-ELECTRO-00003 | IMO Care، 29-11؛ needs_review بسبب اختلاف السعر |
 | موجات فوق صوتية علاجية | Digisonic CWM-302 | تردد 1/3 MHz، شدة منشورة حتى 3 W/cm²، مؤقت 1–60 دقيقة؛ ضمان 12 شهرًا | 59,000 EGP قبل VAT | DEV-ULTRASOUND-00003 | IMO Care، 29-11؛ needs_review حتى تأكيد SKU والتوافر |
 | موجات فوق صوتية محمولة/عيادية | Petron SM500 | صفحة محلية تعرض جهازًا برأس واحد؛ يلزم كتالوج فني للتحقق من التردد والشدة | 6,400 EGP | DEV-ULTRASOUND-00005 | IMO Care، 29-11؛ needs_review |
 | سرير علاج طبيعي كهربائي | سرير Bobath محلي الصنع | نطاق أسعار لعدة تكوينات؛ لا توجد مواصفة موديل واحدة تجمع جميع الأسعار | 25,250–30,750 EGP | DEV-REHAB-TABLE-00001 | IMO Care، 29-11؛ needs_review |
@@ -194,13 +195,14 @@
 | Beurer EM80 | 7,818 | 7,818 في صفحة الفئة؛ صفحة المنتج تعرض 7,999 | لا تغير مؤكد؛ تعارض صفحة الفئة والمنتج |
 | Beurer EM59 replacement set | لم يكن مثبتًا في قاعدة المقارنة | 1,199 | سجل ملحق جديد |
 | Beurer EM49 cable | لم يكن مثبتًا | 999 | سجل ملحق جديد |
-| Health Care TENS/EMS 3-channel – Intercheim | 1,669 في seed data؛ 1,750 في تقرير 15 نوفمبر | 1,750 في صفحة المنتج | مستقر مقارنة برصد 15 نوفمبر؛ نتيجة 1,599 أقدم ولا تعتمد |
+| Health Care TENS/EMS 3-channel – Intercheim | 1,669 في seed data؛ 1,750 في تقرير 15 نوفمبر | صفحة المنتج تعرض 1,599 EGP مقابل سعر سابق مشطوب 1,750 EGP؛ لم يتأكد السعر الحي وقت التواصل | قد يكون خصمًا محتملًا بقيمة 151 جنيهًا (8.6%)، لكنه needs_review ولا يسجل كتغير مؤكد |
 | Healthtronic – IMO Care | غير موجود في قاعدة المقارنة | 2,400–2,550 قبل VAT؛ صفحات أخرى تعرض 3,250–3,600 | سعر جديد، لكن اختلاف النسخ يمنع المقارنة المباشرة |
 | Digisonic CWM-302 | غير موجود | 59,000 قبل VAT | سعر جديد؛ يلزم عرض نهائي وتأكيد مخزون |
 | PHYSIOLED Sonora | غير موجود | 80,399 صفحة منتج / 89,599 صفحة فئة | تعارض 9,200 جنيه |
 | PHYSIOLED Electra 2 | غير موجود | 98,199 صفحة منتج / 109,399 صفحة فئة | تعارض 11,200 جنيه |
 | PHYSIOLED Tesla | غير موجود | 151,799 صفحة منتج / 169,099 صفحة فئة | تعارض 17,300 جنيه |
 | PHYSIOLED Onda | غير موجود | 312,499 | سعر منشور؛ لا توجد مقارنة سابقة |
+| Modus ESWT Redial | غير موجود | 565,000 | سعر جديد منشور لدى IMO Care؛ لا توجد مقارنة سابقة |
 
 **الاستنتاج المحلي:** لم يظهر تغير مؤكد في أسعار Beurer الأساسية أو Health Care TENS مقارنة بآخر تشغيل. أهم تحديث هو رصد أسعار أجهزة PHYSIOLED الاحترافية، لكن تعارض صفحات البائع يمنع اعتمادها كعرض. لا توجد أسعار بيع مباشرة من المصنع أو خصومات مكتوبة.
 
@@ -410,6 +412,7 @@ CNF-00010 Sunnyou وCNF-00011 Rehamed يظلان محجوزين لنفس الس�
 |---|---|
 | Oceanus FSWT-001 | DEV-SHOCKWAVE-00003 |
 | PHYSIOLED Onda | DEV-SHOCKWAVE-00004 |
+| Modus ESWT Redial | DEV-SHOCKWAVE-00005 |
 | Digisonic CWM-302 | DEV-ULTRASOUND-00003 |
 | PHYSIOLED Sonora | DEV-ULTRASOUND-00004 |
 | Petron SM500 | DEV-ULTRASOUND-00005 |
@@ -466,6 +469,7 @@ CNF-00010 Sunnyou وCNF-00011 Rehamed يظلان محجوزين لنفس الس�
 - PS-20261129-ELECTRA2
 - PS-20261129-TESLA
 - PS-20261129-ONDA
+- PS-20261129-MODUS-ESWT
 - PS-20261129-OCE-ESWT001
 - PS-20261129-OCE-ESWT002
 - PS-20261129-OCE-ETUS001
@@ -491,10 +495,10 @@ CNF-00010 Sunnyou وCNF-00011 Rehamed يظلان محجوزين لنفس الس�
 9. Medigroup: https://medigroup-eg.com
 10. Medtecheg: https://medtecheg.com
 11. ServoTrade: https://servotrade.net
-12. Life Medical Consult: https://www.lmc-eg.com
+13. Life Medical Consult: https://www.lmc-eg.com
 
 ### الصين – المصانع والموديلات
-13. Oceanus: https://www.oceanuswave.com
+14. Oceanus: https://www.oceanuswave.com
 14. Oceanus FSWT-001 announcement, 26-11-2026: https://www.oceanuswave.com/news_more?article_id=79
 15. Oceanus ESWT-001: https://www.oceanuswave.com/product_more?product_id=70
 16. Oceanus ETUS-001: https://oceanuswave.com/product_more?product_id=95
